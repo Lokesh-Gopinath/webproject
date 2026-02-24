@@ -1,0 +1,11 @@
+# CODEOWNERS
+# This file defines individuals or teams who are responsible for code in this repository.
+# Code owners are automatically requested for review when a pull request modifies code they own.
+# Syntax: <pattern> <owner> [<owner> ...]
+# To grant automatic code review requests to a collaborator, add their GitHub username below.
+#
+# Example: to add a collaborator named "alice" as a global code owner:
+#   * @alice
+#
+# Current code owners (repository admin):
+* @Lokesh-Gopinath
